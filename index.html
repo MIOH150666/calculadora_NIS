@@ -4,23 +4,22 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Freceuncia Angular</title>
+    <title>NIVEL DE INTENSIDAD SONORO</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
 </head>
 
 <body>
     <div class="container">
-        <h1>Calculadora de Frecuencia Angular</h1>
+        <h1>Calculadora de NIS (Nivel de Intensidad Sonora)</h1>
 
-        <label for="frecuencia">Ingresa la Frecuencia (Hz)</label>
-        <input type="number" id="frecuencia" placeholder="Ej:100">
+        <label for="Intensidad_sonora">Ingrese la Intensidad sonora deseada desde los 1e-12dB hasta el 1dB</label>
+        <input type="number" id="Intensidad_sonora" placeholder="1e-5">
 
-        <button onclick="calcularFrecuenciaAngular()">Calcular</button>
+        <button onclick="calcularNIS()">Calcular</button>
 
         <p id="resultado"></p>
     </div>
-
-    <script src="script.js"></script>
 </body>
 
 </html>
